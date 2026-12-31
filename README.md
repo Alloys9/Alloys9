@@ -1,6 +1,6 @@
 # Alloys Amasakha
 
-Software engineer and founder of [Eutopian Tech](https://www.eutopiantech.com). I design, build and run production systems end to end: backend, mobile, web, payments, infrastructure and CI.
+Software engineer and founder of [Eutopian Tech](https://www.eutopiantech.com). I design, build and run production systems end to end: backend, mobile, web, payments and infrastructure.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/alloys-amasakha-681886255/)
 [![Website](https://img.shields.io/badge/eutopiantech.com-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://www.eutopiantech.com)
@@ -32,7 +32,3 @@ Software engineer and founder of [Eutopian Tech](https://www.eutopiantech.com). 
 - [mpesa-rahisi](https://github.com/Alloys9/mpesa-rahisi): M-Pesa STK Push and callback handling for Laravel.
 - [paystack-rahisi](https://github.com/Alloys9/paystack-rahisi): Paystack integration package for Laravel.
 - [flutter_paystack](https://github.com/Alloys9/flutter_paystack): Paystack payments for Flutter.
-
-### How I work
-
-Typed, tested code. Security and code reviews before release. Lean CI with hard time budgets. Systems built to be maintained, not just shipped.
