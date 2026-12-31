@@ -1,100 +1,38 @@
-# Hi 👋, I'm Alloys Amasakha
-<p align="right">
-</p>
+# Alloys Amasakha
 
-<p align="center">
-  <a href="https://linkedin.com/in/alloys-amasakha-681886255/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=Linkedin" alt="LinkedIn" />
-  </a>
-</p>
+Software engineer and founder of [Eutopian Tech](https://www.eutopiantech.com). I design, build and run production systems end to end: backend, mobile, web, payments, infrastructure and CI.
 
-### About Me
-Focus on building robust web and mobile applications powered by cutting-edge technologies.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/alloys-amasakha-681886255/)
+[![Website](https://img.shields.io/badge/eutopiantech.com-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://www.eutopiantech.com)
+[![Email](https://img.shields.io/badge/alloys@eutopiantech.com-111111?style=flat-square&logo=gmail&logoColor=white)](mailto:alloys@eutopiantech.com)
 
-- 👨‍💻 Interests: Explore my projects, showcasing expertise in full-stack development, machine learning, and AI, at  <a href="https://www.eutopiantech.com/project" target="_blank" title="eutopiantech">eutopiantech.com/projects.</a> 
+### What I build
 
-- 📝 Blog: I share insights on software development, AI, and cybersecurity through articles on Eutopian Community.
+- **Cross-platform apps (Flutter):** one codebase shipped to Android, iOS, web and desktop. Offline-first data, Firestore sync, role-based access, installers for Windows and macOS.
+- **Business platforms (Laravel):** multi-tenant web systems with admin consoles, workflows, reporting and data-protection compliance.
+- **Point of sale and operations:** orders, inventory, bookings, expenses and financial reporting for hospitality and retail.
+- **Marketplaces and logistics:** vendor, customer and courier flows with maps, notifications and payments.
+- **Applied AI:** FastAPI services with state machines and schema-constrained multimodal LLM inference.
+- **Payments:** M-Pesa (Daraja STK Push) and Paystack integrations, including open-source packages.
 
-- 💬 Ask Me About: Flutter, Laravel, FastAPI, Python, React, Machine Learning, AI Model Deployment, and Cybersecurity Best Practices.
+### Stack
 
-- 📫 Contact: Reach out to me at alloys@eutopiantech.com for collaborations or inquiries.
+| Layer | Tools |
+|---|---|
+| Languages | Dart, PHP, Python, TypeScript/JavaScript, Kotlin, Java, SQL |
+| Mobile and desktop | Flutter, Riverpod, go_router, Drift |
+| Web | Laravel, Livewire, Tailwind CSS, Vite |
+| APIs and services | FastAPI, Pydantic, REST, webhooks |
+| Data | PostgreSQL, MySQL, SQLite, Firebase (Firestore, Auth, Functions) |
+| Infrastructure | Docker, Laravel Forge, GitHub Actions, Linux |
+| Payments | M-Pesa Daraja, Paystack |
 
+### Open source
 
-### Languages and Tools
-<p align="left">
-  <!-- Backend Technologies -->
-  <a href="https://www.python.org" target="_blank" title="Python">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <a href="https://fastapi.tiangolo.com" target="_blank" title="FastAPI">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <a href="https://www.java.com" target="_blank" title="Java">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <a href="https://laravel.com" target="_blank" title="Laravel">
-    <img src="https://www.vectorlogo.zone/logos/laravel/laravel-ar21.svg" alt="Laravel" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <a href="https://nodejs.org" target="_blank" title="Node.js">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <br/>
+- [mpesa-rahisi](https://github.com/Alloys9/mpesa-rahisi): M-Pesa STK Push and callback handling for Laravel.
+- [paystack-rahisi](https://github.com/Alloys9/paystack-rahisi): Paystack integration package for Laravel.
+- [flutter_paystack](https://github.com/Alloys9/flutter_paystack): Paystack payments for Flutter.
 
-  <!-- Mobile Development -->
-  <a href="https://dart.dev" target="_blank" title="Dart">
-    <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="Dart" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <a href="https://flutter.dev" target="_blank" title="Flutter">
-    <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="Flutter" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <a href="https://kotlinlang.org" target="_blank" title="Kotlin">
-    <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="Kotlin" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <br/>
+### How I work
 
-  <!-- Frontend Technologies -->
-   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" title="JavaScript">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" title="HTML5">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40" style="margin: 10px;"/>
-  </a>
-
-
-  <br/>
-
-  <!-- Databases and Cloud -->
-  <a href="https://www.mysql.com" target="_blank" title="MySQL">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <a href="https://firebase.google.com" target="_blank" title="Firebase">
-    <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="Firebase" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <a href="https://www.mongodb.com" target="_blank" title="MongoDB">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <a href="https://www.postgresql.org" target="_blank" title="PostgreSQL">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <br/>
-
-  <!-- Tools -->
-  <a href="https://www.figma.com" target="_blank" title="Figma">
-    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" height="40" style="margin: 10px;"/>
-  </a>
-  <a href="https://git-scm.com" target="_blank" title="Git">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40" style="margin: 10px;"/>
-  </a>
-</p>
-
-
-### Dev Jokes & Fun
-<p align="center">
-  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZGl6MGJzeGtlbDYwMnh2ZjdjeXozenlqdHlkN2VlbGl0YTl1eWQ2MCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/kbRb4eyCNC0aMz5x68/giphy.webp" width="200" />
-</p>
-
-<p align="center">
-  <img src="https://readme-jokes.vercel.app/api" alt="Jokes Card" />
-</p>
-
-<p align="center">Happy Coding!! 😊</p>
+Typed, tested code. Security and code reviews before release. Lean CI with hard time budgets. Systems built to be maintained, not just shipped.
